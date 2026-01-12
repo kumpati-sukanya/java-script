@@ -1,0 +1,10 @@
+let x = 10;
+console.log(9 == 9);
+console.log(9 == "9");
+console.log(9 === 9);
+console.log(9 === "9");
+console.log(1 == true);
+console.log(1 == "one");
+console.log(1 === true);
+console.log(NaN == NaN);
+console.log(NaN === NaN);

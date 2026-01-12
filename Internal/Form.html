@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        #container{
+            height: 15vh;
+            width: 25vh;
+            border: 3px solid;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <h1><u>Form</u></h1>
+    <div id="container">
+        <form action="">
+            <table>
+                <tr>
+                    <td><input type="text" placeholder="Username" id="username" onkeyup="enterKey(event)"></td>
+                </tr>
+                <tr>
+                    <td><input type="password" placeholder="Password" id="password"></td>
+                </tr>
+                <tr>
+                    <td><input type="password" placeholder="Confirm Password" onclick="password1()"></td>
+                </tr>
+            </table>
+            <button onclick="submit()">submit</button>
+        </form>
+    </div>
+    <script src="./Form.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input readonly>
+    <table border cellspacing="0" cellpadding="10">
+        <tr>
+            <td colspan="2" onclick="emptyFeild()">CE</td>
+            <td onclick="getValue(event)">*</td>
+            <td onclick="getValue(event)">/</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">7</td>
+            <td onclick="getValue(event)">8</td>
+            <td onclick="getValue(event)">9</td>
+            <td onclick="getValue(event)">-</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">4</td>
+            <td onclick="getValue(event)">5</td>
+            <td onclick="getValue(event)">6</td>
+            <td onclick="getValue(event)">+</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">1</td>
+            <td onclick="getValue(event)">2</td>
+            <td onclick="getValue(event)">3</td>
+            <td rowspan="2" onclick="result()">=</td>
+        </tr>
+        <tr>
+            <td onclick="getValue(event)">0</td>
+            <td onclick="getValue(event)">.</td>
+            <td onclick="getValue(event)">%</td>
+        </tr>
+    </table>
+    <script src="./Calci.js"></script>
+</body>
+</html>
